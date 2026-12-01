@@ -1,0 +1,18 @@
+{
+  "phase": "real",
+  "dataset": "Iris",
+  "seed": 0,
+  "n": 150,
+  "dim": 4,
+  "data_sha256": "012f498fe9c8b3b34212c3c5d98e1f03f2f79931cd49349beb1bad64dcf164a7",
+  "reference_sha256": "734737f11162991213afc3a96aa5e8823b2d9cdcfb8992df1e85a0bae44b2395",
+  "graph_seconds": 0.0034205900001325062,
+  "total_seconds": 1.3214909939997597,
+  "peak_rss_kib": 332272,
+  "generated": 111,
+  "excluded": 16,
+  "duplicate": 30,
+  "unique": 65,
+  "failures": [],
+  "kmax": 10
+}

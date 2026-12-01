@@ -1,0 +1,18 @@
+{
+  "phase": "selection",
+  "dataset": "Four parallel waves",
+  "seed": 502,
+  "n": 400,
+  "dim": 2,
+  "data_sha256": "9d6da8e43bfad86b620c01401e14daae18c7e586ee72a5395f9290756f564331",
+  "reference_sha256": "450e9fa3dd4cf6718e5e46ae44e67497c87dd9aad7a5db67c1468797b584854c",
+  "graph_seconds": 0.006163000000015018,
+  "total_seconds": 2.6697135959998377,
+  "peak_rss_kib": 329892,
+  "generated": 111,
+  "excluded": 24,
+  "duplicate": 5,
+  "unique": 82,
+  "failures": [],
+  "kmax": 10
+}

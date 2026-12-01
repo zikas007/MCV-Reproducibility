@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "wut/twosplashes",
+  "seed": 0,
+  "n": 400,
+  "dim": 2,
+  "data_sha256": "c6da38b267834c85fdf8cb8ab1ce98c8ac2056f497b135e708b7e11824673a3c",
+  "reference_sha256": "e380ada1ae0252625e281759ca2be1d7a30e6e7c4f16bb7df8aab69feff807a5",
+  "graph_seconds": 0.013360144000216678,
+  "total_seconds": 8.152793125999779,
+  "peak_rss_kib": 304592,
+  "generated": 271,
+  "excluded": 82,
+  "duplicate": 15,
+  "unique": 174,
+  "failures": [],
+  "kmax": 30
+}

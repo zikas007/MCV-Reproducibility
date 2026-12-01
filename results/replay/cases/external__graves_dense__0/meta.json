@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "graves/dense",
+  "seed": 0,
+  "n": 200,
+  "dim": 2,
+  "data_sha256": "abd5a4e600bca4aff95e1bfc0851e30c98179be3946e7dcaf5c97c8ec22061e0",
+  "reference_sha256": "dee32dde3334b62a6a653db4e29ec631f4f4036711d8d099de7515b4d546816a",
+  "graph_seconds": 0.002618242000153259,
+  "total_seconds": 1.0138298820002092,
+  "peak_rss_kib": 303480,
+  "generated": 111,
+  "excluded": 23,
+  "duplicate": 23,
+  "unique": 65,
+  "failures": [],
+  "kmax": 10
+}

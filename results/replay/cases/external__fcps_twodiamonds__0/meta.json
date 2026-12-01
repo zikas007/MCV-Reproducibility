@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "fcps/twodiamonds",
+  "seed": 0,
+  "n": 800,
+  "dim": 2,
+  "data_sha256": "d6798e99036e539a1bca35c9f1b017fe2fdb788538d12ab4734230575d76fb18",
+  "reference_sha256": "ac4f4560f250e31f135643c680683661ace185e63c3f7879c747222b53dd9b89",
+  "graph_seconds": 0.03420779299995047,
+  "total_seconds": 6.004719674000171,
+  "peak_rss_kib": 332272,
+  "generated": 111,
+  "excluded": 29,
+  "duplicate": 13,
+  "unique": 69,
+  "failures": [],
+  "kmax": 10
+}

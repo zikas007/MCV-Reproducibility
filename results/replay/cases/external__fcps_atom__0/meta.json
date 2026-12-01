@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "fcps/atom",
+  "seed": 0,
+  "n": 800,
+  "dim": 3,
+  "data_sha256": "3b2a4bc0b0fe61a8188b480b539b37dc697a0f1b3eb3b22f9d532f8a9bca5698",
+  "reference_sha256": "ac4f4560f250e31f135643c680683661ace185e63c3f7879c747222b53dd9b89",
+  "graph_seconds": 0.04107971300027202,
+  "total_seconds": 5.7468152270002975,
+  "peak_rss_kib": 303480,
+  "generated": 111,
+  "excluded": 17,
+  "duplicate": 18,
+  "unique": 76,
+  "failures": [],
+  "kmax": 10
+}

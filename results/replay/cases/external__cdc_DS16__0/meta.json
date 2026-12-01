@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "cdc/DS16",
+  "seed": 0,
+  "n": 356,
+  "dim": 2,
+  "data_sha256": "ba61569aecf4416b5b39a087272197e186bd52a7b72957d0f6ada88506305b0f",
+  "reference_sha256": "2493f318214b1d2a6e8d7d6901273a93893d7546c787aaec7c3deb964a8c4f47",
+  "graph_seconds": 0.013604024999949615,
+  "total_seconds": 2.3507244390002597,
+  "peak_rss_kib": 269692,
+  "generated": 111,
+  "excluded": 15,
+  "duplicate": 28,
+  "unique": 68,
+  "failures": [],
+  "kmax": 10
+}

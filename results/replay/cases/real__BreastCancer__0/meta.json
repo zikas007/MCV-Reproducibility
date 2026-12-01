@@ -1,0 +1,18 @@
+{
+  "phase": "real",
+  "dataset": "BreastCancer",
+  "seed": 0,
+  "n": 569,
+  "dim": 30,
+  "data_sha256": "6b202a2072f9a0385f405a8f8605b1b06f6f36ae6d23d9cd6cbbc0974a416bc7",
+  "reference_sha256": "1763c0f8cd3f454b9eda72031113884593bb382411c0cd511e3ec6e7ac85cddb",
+  "graph_seconds": 0.01656800699993255,
+  "total_seconds": 3.0159521840000707,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 45,
+  "duplicate": 2,
+  "unique": 64,
+  "failures": [],
+  "kmax": 10
+}

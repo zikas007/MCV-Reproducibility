@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "wut/x1",
+  "seed": 0,
+  "n": 120,
+  "dim": 2,
+  "data_sha256": "d20b36fe5b1017d3c014e877d1eb653d4a4558beb316f0d319d7db817b9fac95",
+  "reference_sha256": "ceae0e8f61941a0213c6ea095e6081bd6c5f8572b5ce432e598bfffb3ea20549",
+  "graph_seconds": 0.0012255830001777213,
+  "total_seconds": 0.7474814080001124,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 16,
+  "duplicate": 40,
+  "unique": 55,
+  "failures": [],
+  "kmax": 10
+}

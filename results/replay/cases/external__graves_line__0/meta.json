@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "graves/line",
+  "seed": 0,
+  "n": 250,
+  "dim": 2,
+  "data_sha256": "02b1e71db09f226e0eb7747a66a88bcad1d973ff2ebaad6ddc3665cdb4fdebdc",
+  "reference_sha256": "51e1c5a697acaf9d5a50db8a27271fc62a93007ae7a2609aee0b926da2f5ecd8",
+  "graph_seconds": 0.0028209329998389876,
+  "total_seconds": 1.2601018509999449,
+  "peak_rss_kib": 303480,
+  "generated": 111,
+  "excluded": 19,
+  "duplicate": 18,
+  "unique": 74,
+  "failures": [],
+  "kmax": 10
+}

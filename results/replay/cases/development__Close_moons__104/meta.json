@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "Close moons",
+  "seed": 104,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "8a273a771caf18e1750766017100e18291b9f0f7c6ea674caa276ada0e2dc565",
+  "reference_sha256": "b223e970b098022e84dcdeb3d273ea235860113d1f90321e50709a5b80ec7306",
+  "graph_seconds": 0.006764317999568448,
+  "total_seconds": 1.6846180299999105,
+  "peak_rss_kib": 329892,
+  "generated": 111,
+  "excluded": 19,
+  "duplicate": 17,
+  "unique": 75,
+  "failures": [],
+  "kmax": 10
+}

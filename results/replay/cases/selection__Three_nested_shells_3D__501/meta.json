@@ -1,0 +1,18 @@
+{
+  "phase": "selection",
+  "dataset": "Three nested shells 3D",
+  "seed": 501,
+  "n": 420,
+  "dim": 3,
+  "data_sha256": "36f683098ff2e6788eae16fbc592bd30109d7ad8a51a7c4cd3ba533a69c4a64e",
+  "reference_sha256": "b665fdf898076b4318ccc69af3e139c29b3c0ecafe41759f67771b293df99e7b",
+  "graph_seconds": 0.023222449999593664,
+  "total_seconds": 7.8195537929996135,
+  "peak_rss_kib": 402924,
+  "generated": 111,
+  "excluded": 18,
+  "duplicate": 19,
+  "unique": 74,
+  "failures": [],
+  "kmax": 10
+}

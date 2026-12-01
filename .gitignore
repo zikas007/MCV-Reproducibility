@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+inputs/r4/data/
+inputs/r6/input_cache/
+rerun/
+*.tmp

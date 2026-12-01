@@ -1,0 +1,18 @@
+{
+  "phase": "selection",
+  "dataset": "Five concentric rings",
+  "seed": 501,
+  "n": 475,
+  "dim": 2,
+  "data_sha256": "6a0c7a1540cfdf40c5c31b44f6cea9889153489f50ac92f901274d03a8673f53",
+  "reference_sha256": "8340aa361013bd335fae2eac5be9cd521b9c4d80684b1d35e0a8476ab4a5dbd6",
+  "graph_seconds": 0.01480000999981712,
+  "total_seconds": 4.029668039000171,
+  "peak_rss_kib": 402924,
+  "generated": 111,
+  "excluded": 18,
+  "duplicate": 12,
+  "unique": 81,
+  "failures": [],
+  "kmax": 10
+}

@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "graves/parabolic",
+  "seed": 0,
+  "n": 1000,
+  "dim": 2,
+  "data_sha256": "96dc7d8cea065121067389fd11856179c6eb85cf5fd8e0eb2cad4443d6382fbc",
+  "reference_sha256": "6401c1e292cd344f62f6422f8601beacce9b5ee9bb826eb8e12bde80674f1d32",
+  "graph_seconds": 0.19359006600006978,
+  "total_seconds": 29.545738994000203,
+  "peak_rss_kib": 304592,
+  "generated": 271,
+  "excluded": 53,
+  "duplicate": 3,
+  "unique": 215,
+  "failures": [],
+  "kmax": 30
+}

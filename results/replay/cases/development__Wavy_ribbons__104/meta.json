@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "Wavy ribbons",
+  "seed": 104,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "306bd0e54ec9f55a076e02a59af9c21dfb6979aab6616869b797bbd8e5028f9d",
+  "reference_sha256": "b694bf4661950e06ba8be4717da594ac7dbf03586a523a2195113fcfe3ff2350",
+  "graph_seconds": 0.007892914999956702,
+  "total_seconds": 2.9157968210001854,
+  "peak_rss_kib": 402924,
+  "generated": 111,
+  "excluded": 22,
+  "duplicate": 4,
+  "unique": 85,
+  "failures": [],
+  "kmax": 10
+}

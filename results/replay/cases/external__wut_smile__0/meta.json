@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "wut/smile",
+  "seed": 0,
+  "n": 1000,
+  "dim": 2,
+  "data_sha256": "283cbd79c9d8cb5a5f246d6302f4281bd0c0fcde96609287ec0d320334ae32b9",
+  "reference_sha256": "105b8abcce9b4166002944830dd7d9a6f275be02e22966a9a806c60833a73366",
+  "graph_seconds": 0.04479809899976317,
+  "total_seconds": 11.827920687999722,
+  "peak_rss_kib": 329892,
+  "generated": 111,
+  "excluded": 30,
+  "duplicate": 10,
+  "unique": 71,
+  "failures": [],
+  "kmax": 10
+}

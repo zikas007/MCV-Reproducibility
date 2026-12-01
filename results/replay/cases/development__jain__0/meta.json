@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "jain",
+  "seed": 0,
+  "n": 373,
+  "dim": 2,
+  "data_sha256": "e6cf25984f1bdfd6e915368f7959e94f9ba62e5e3db51aa40225f11edb3a2ac4",
+  "reference_sha256": "f5390b9ac9c3c3a672755bdeec0a88e47c9a33dded1af3e6be395e299aa163d5",
+  "graph_seconds": 0.008985949999896548,
+  "total_seconds": 2.671135416999732,
+  "peak_rss_kib": 402924,
+  "generated": 111,
+  "excluded": 19,
+  "duplicate": 11,
+  "unique": 81,
+  "failures": [],
+  "kmax": 10
+}

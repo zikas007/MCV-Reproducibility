@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "fcps/chainlink",
+  "seed": 0,
+  "n": 1000,
+  "dim": 3,
+  "data_sha256": "715b726b5ea37f057ea31c02379b0acad0116eec31d13ded6b298a98aa4685ce",
+  "reference_sha256": "58668f5323e7483ede33f742870c5a0a00a75b7b5eeb4fe57da3891e1bd9058e",
+  "graph_seconds": 0.049161718000050314,
+  "total_seconds": 5.548130807000234,
+  "peak_rss_kib": 318988,
+  "generated": 111,
+  "excluded": 28,
+  "duplicate": 18,
+  "unique": 65,
+  "failures": [],
+  "kmax": 10
+}

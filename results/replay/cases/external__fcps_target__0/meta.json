@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "fcps/target",
+  "seed": 0,
+  "n": 770,
+  "dim": 2,
+  "data_sha256": "d7af40aaeecd439918a5f8b8c97585ef8f343223644235d9e8f6064485b1473c",
+  "reference_sha256": "4c73b6b1d31babf5b745f84e77faa0b2c497b7af16c2e478391842c8ce98b78d",
+  "graph_seconds": 0.037819020000370074,
+  "total_seconds": 8.379837540000153,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 17,
+  "duplicate": 18,
+  "unique": 76,
+  "failures": [],
+  "kmax": 10
+}

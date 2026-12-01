@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "Moons",
+  "seed": 104,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "90c9c2ed17f9cdc92cccd0e839d670b507a406756511ceefc17db9b9e32733ec",
+  "reference_sha256": "b223e970b098022e84dcdeb3d273ea235860113d1f90321e50709a5b80ec7306",
+  "graph_seconds": 0.009158037999895896,
+  "total_seconds": 2.7843471669998507,
+  "peak_rss_kib": 402924,
+  "generated": 111,
+  "excluded": 16,
+  "duplicate": 20,
+  "unique": 75,
+  "failures": [],
+  "kmax": 10
+}

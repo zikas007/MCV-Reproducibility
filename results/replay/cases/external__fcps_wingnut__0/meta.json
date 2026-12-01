@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "fcps/wingnut",
+  "seed": 0,
+  "n": 1016,
+  "dim": 2,
+  "data_sha256": "8372ffd21d1492372910bd60612a3d126ad202f5b63f0f3c5e0bff02b7ec76b3",
+  "reference_sha256": "eb124ef42c25b3241451469e21e4a1f76d4b7aa6cf4127cc584848bccda4848a",
+  "graph_seconds": 0.04801463000012518,
+  "total_seconds": 5.575552265999704,
+  "peak_rss_kib": 318988,
+  "generated": 111,
+  "excluded": 23,
+  "duplicate": 14,
+  "unique": 74,
+  "failures": [],
+  "kmax": 10
+}

@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "pathbased",
+  "seed": 0,
+  "n": 300,
+  "dim": 2,
+  "data_sha256": "70bc88ca6c72a9a93858ef799e892b4daf54d7dfd978f9a6592d83288d0a31e7",
+  "reference_sha256": "badbf8585933f2b1b0bdff9aeabfccc0fd038b75cffdda59bb3bcba2b759ca22",
+  "graph_seconds": 0.004288302000077238,
+  "total_seconds": 1.4880344810003407,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 20,
+  "duplicate": 11,
+  "unique": 80,
+  "failures": [],
+  "kmax": 10
+}

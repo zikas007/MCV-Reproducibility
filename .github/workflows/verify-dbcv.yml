@@ -1,0 +1,27 @@
+name: Official DBCV numerical verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt hdbscan==0.8.44
+      - run: python code/fetch_inputs.py --phase external
+      - run: python code/verify_dbcv.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-dbcv-verification
+          path: official_dbcv/
+          if-no-files-found: warn

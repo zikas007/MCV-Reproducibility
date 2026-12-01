@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "flame",
+  "seed": 0,
+  "n": 240,
+  "dim": 2,
+  "data_sha256": "6df4686d71928bb2f744dbb3ab139d4d293055b30ffa2c29b0c84a1f77bb7190",
+  "reference_sha256": "0f8dfa7f442667096f1e00160824f8efb6bf83faae0e4c263c2104c82870659e",
+  "graph_seconds": 0.003200808000201505,
+  "total_seconds": 1.1060647019999124,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 30,
+  "duplicate": 14,
+  "unique": 67,
+  "failures": [],
+  "kmax": 10
+}

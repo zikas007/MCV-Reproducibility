@@ -1,0 +1,18 @@
+{
+  "phase": "selection",
+  "dataset": "Ring and disk",
+  "seed": 501,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "7e7ca4692401235c30da332b3b686597aa5eb800f69f7bd4d80177a3e7eee895",
+  "reference_sha256": "9741dde226ec760724599767d2c4a790073e7b54533136a4d8319eb08a0d53ee",
+  "graph_seconds": 0.03307346400015376,
+  "total_seconds": 3.268138315000215,
+  "peak_rss_kib": 402924,
+  "generated": 111,
+  "excluded": 20,
+  "duplicate": 17,
+  "unique": 74,
+  "failures": [],
+  "kmax": 10
+}

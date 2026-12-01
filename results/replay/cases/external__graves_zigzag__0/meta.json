@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "graves/zigzag",
+  "seed": 0,
+  "n": 250,
+  "dim": 2,
+  "data_sha256": "36955ac4e6fd938675c3e7c12bc4bfb3a5ebc2c47f4803709e928b740ae5d1ea",
+  "reference_sha256": "904ee21443a80023db0b11e2e424724e0b78ae92e2d67ff28e5718f88b4f69ef",
+  "graph_seconds": 0.00515313400001105,
+  "total_seconds": 1.9473229709997213,
+  "peak_rss_kib": 332272,
+  "generated": 111,
+  "excluded": 18,
+  "duplicate": 20,
+  "unique": 73,
+  "failures": [],
+  "kmax": 10
+}

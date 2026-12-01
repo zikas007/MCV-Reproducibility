@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "compound",
+  "seed": 0,
+  "n": 399,
+  "dim": 2,
+  "data_sha256": "76882460eecc144220dca1b24eb1a0b9e5af392fcaad66c0b5122e160d3ee7b8",
+  "reference_sha256": "25a0600d69cace9d1765f1a487f4f961928ff30848ebc0f28043e4ec7dc260fe",
+  "graph_seconds": 0.009576671000104398,
+  "total_seconds": 2.6473330829999213,
+  "peak_rss_kib": 332272,
+  "generated": 111,
+  "excluded": 9,
+  "duplicate": 24,
+  "unique": 78,
+  "failures": [],
+  "kmax": 10
+}

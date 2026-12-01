@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "Noisy spirals",
+  "seed": 100,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "c1bcbfc78394f773d31652ac24660050d94a8c38961cc6bdb6ebe68f9a56c46e",
+  "reference_sha256": "95b2884c002cb6f27ba79e347640c2cb841df55500dffa296f849f770ac60081",
+  "graph_seconds": 0.0075871620001635165,
+  "total_seconds": 2.1033587000001717,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 15,
+  "duplicate": 8,
+  "unique": 88,
+  "failures": [],
+  "kmax": 10
+}

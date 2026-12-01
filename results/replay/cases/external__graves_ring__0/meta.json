@@ -1,0 +1,18 @@
+{
+  "phase": "external",
+  "dataset": "graves/ring",
+  "seed": 0,
+  "n": 1000,
+  "dim": 2,
+  "data_sha256": "81c97a512fe50a22373e01b424127c95ab19e6e2ae959b2b7b7f16e4ce86f6fb",
+  "reference_sha256": "58668f5323e7483ede33f742870c5a0a00a75b7b5eeb4fe57da3891e1bd9058e",
+  "graph_seconds": 0.043090337999728945,
+  "total_seconds": 7.259276353000132,
+  "peak_rss_kib": 329892,
+  "generated": 111,
+  "excluded": 23,
+  "duplicate": 15,
+  "unique": 73,
+  "failures": [],
+  "kmax": 10
+}

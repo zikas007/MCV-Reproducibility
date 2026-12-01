@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "Rings3",
+  "seed": 101,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "b76307f392775ad1520fcabd35434c9c93de6aa0a08cffce14b5dc978c9f837e",
+  "reference_sha256": "0640133755f76eb7ed1ef4e8d9614630f85f7a4dcf1010feb2d62b48560a8093",
+  "graph_seconds": 0.008269153000128426,
+  "total_seconds": 3.09753190299989,
+  "peak_rss_kib": 402924,
+  "generated": 111,
+  "excluded": 13,
+  "duplicate": 18,
+  "unique": 80,
+  "failures": [],
+  "kmax": 10
+}

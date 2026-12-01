@@ -1,0 +1,18 @@
+{
+  "phase": "selection",
+  "dataset": "Spirals3",
+  "seed": 501,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "702acde3860c20ac28c0a99ad8607c50653ae419547332f206aaeae79cb3564f",
+  "reference_sha256": "a8d57120ba6862c3592c578b1b0cc261a1ffc19afa9e86f9e126dc96535eb594",
+  "graph_seconds": 0.009384464000049775,
+  "total_seconds": 3.5799786120001045,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 18,
+  "duplicate": 14,
+  "unique": 79,
+  "failures": [],
+  "kmax": 10
+}

@@ -1,0 +1,64 @@
+phase,index,case,correct,N
+Development,MCV,merge,20,24
+Development,MCV,split,56,56
+Development,MCV,corrupt,56,56
+Development,Macro baseline,merge,16,24
+Development,Macro baseline,split,56,56
+Development,Macro baseline,corrupt,56,56
+Development,Relative variant,merge,23,24
+Development,Relative variant,split,54,56
+Development,Relative variant,corrupt,56,56
+Development,DBCV (reimpl.),merge,22,24
+Development,DBCV (reimpl.),split,49,56
+Development,DBCV (reimpl.),corrupt,56,56
+Development,Silhouette,merge,2,24
+Development,Silhouette,split,28,56
+Development,Silhouette,corrupt,56,56
+Development,DB,merge,14,24
+Development,DB,split,7,56
+Development,DB,corrupt,46,56
+Development,CH,merge,15,24
+Development,CH,split,4,56
+Development,CH,corrupt,46,56
+Selection,MCV,merge,19,24
+Selection,MCV,split,42,42
+Selection,MCV,corrupt,42,42
+Selection,Macro baseline,merge,17,24
+Selection,Macro baseline,split,42,42
+Selection,Macro baseline,corrupt,42,42
+Selection,Relative variant,merge,21,24
+Selection,Relative variant,split,41,42
+Selection,Relative variant,corrupt,42,42
+Selection,DBCV (reimpl.),merge,21,24
+Selection,DBCV (reimpl.),split,37,42
+Selection,DBCV (reimpl.),corrupt,42,42
+Selection,Silhouette,merge,3,24
+Selection,Silhouette,split,27,42
+Selection,Silhouette,corrupt,37,42
+Selection,DB,merge,14,24
+Selection,DB,split,6,42
+Selection,DB,corrupt,31,42
+Selection,CH,merge,9,24
+Selection,CH,split,4,42
+Selection,CH,corrupt,30,42
+External,MCV,merge,14,16
+External,MCV,split,25,26
+External,MCV,corrupt,26,26
+External,Macro baseline,merge,13,16
+External,Macro baseline,split,25,26
+External,Macro baseline,corrupt,26,26
+External,Relative variant,merge,14,16
+External,Relative variant,split,24,26
+External,Relative variant,corrupt,26,26
+External,DBCV (reimpl.),merge,14,16
+External,DBCV (reimpl.),split,24,26
+External,DBCV (reimpl.),corrupt,26,26
+External,Silhouette,merge,12,16
+External,Silhouette,split,16,26
+External,Silhouette,corrupt,26,26
+External,DB,merge,11,16
+External,DB,split,16,26
+External,DB,corrupt,24,26
+External,CH,merge,12,16
+External,CH,split,14,26
+External,CH,corrupt,24,26

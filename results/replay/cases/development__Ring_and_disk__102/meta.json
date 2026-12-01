@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "Ring and disk",
+  "seed": 102,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "4a14ca8221a796f6813fbfa74314d08cf840a5272c47f9ec047c028c491b9430",
+  "reference_sha256": "3431bb398cd27373ba80da62dabb556cc953da9aca8afa3c0b3d31523434d1e2",
+  "graph_seconds": 0.006241818000034982,
+  "total_seconds": 1.6944141650001256,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 22,
+  "duplicate": 17,
+  "unique": 72,
+  "failures": [],
+  "kmax": 10
+}

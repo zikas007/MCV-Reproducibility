@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "Linked rings 3D",
+  "seed": 101,
+  "n": 360,
+  "dim": 3,
+  "data_sha256": "25536f8ad905598bfe56d040712cfb1e6c171b38d433330eb3ba57a7e4b767ac",
+  "reference_sha256": "725bb1aff13c2a31f80775067a28da45d1f26bb279490c7de859c9c14d115536",
+  "graph_seconds": 0.006030689999988681,
+  "total_seconds": 1.798488222999822,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 17,
+  "duplicate": 18,
+  "unique": 76,
+  "failures": [],
+  "kmax": 10
+}

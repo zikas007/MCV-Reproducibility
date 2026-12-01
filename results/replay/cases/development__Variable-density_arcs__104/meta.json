@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "Variable-density arcs",
+  "seed": 104,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "ef2e98961f37d4f70f23ff48b8eea57a53baf7fcbf5e6909cab7142589ea1979",
+  "reference_sha256": "b223e970b098022e84dcdeb3d273ea235860113d1f90321e50709a5b80ec7306",
+  "graph_seconds": 0.009024757000133832,
+  "total_seconds": 2.871713176999947,
+  "peak_rss_kib": 332272,
+  "generated": 111,
+  "excluded": 18,
+  "duplicate": 17,
+  "unique": 76,
+  "failures": [],
+  "kmax": 10
+}

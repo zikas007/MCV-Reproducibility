@@ -1,0 +1,18 @@
+{
+  "phase": "selection",
+  "dataset": "Four petals",
+  "seed": 502,
+  "n": 400,
+  "dim": 2,
+  "data_sha256": "0addf4a91b4503697132b78176f86dcdb67e8cde7f1fa685f4b7153fdb974f63",
+  "reference_sha256": "450e9fa3dd4cf6718e5e46ae44e67497c87dd9aad7a5db67c1468797b584854c",
+  "graph_seconds": 0.010890410999763844,
+  "total_seconds": 3.134954996000033,
+  "peak_rss_kib": 332272,
+  "generated": 111,
+  "excluded": 17,
+  "duplicate": 30,
+  "unique": 64,
+  "failures": [],
+  "kmax": 10
+}

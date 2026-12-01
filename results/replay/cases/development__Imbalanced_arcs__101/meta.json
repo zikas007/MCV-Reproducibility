@@ -1,0 +1,18 @@
+{
+  "phase": "development",
+  "dataset": "Imbalanced arcs",
+  "seed": 101,
+  "n": 360,
+  "dim": 2,
+  "data_sha256": "fbfca1a3396d426cba27a85febfbe1bd6884e2f9937971939e57a33c3872fc42",
+  "reference_sha256": "37ddea50b4b3a1d7d23be23825cb49c8e10592dfbca82e7250e980bc7111d23a",
+  "graph_seconds": 0.006324520999896777,
+  "total_seconds": 1.9149593550000645,
+  "peak_rss_kib": 311684,
+  "generated": 111,
+  "excluded": 13,
+  "duplicate": 16,
+  "unique": 82,
+  "failures": [],
+  "kmax": 10
+}
