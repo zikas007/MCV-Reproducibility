@@ -28,7 +28,7 @@ def main(root,src,plots=False):
   dif=(x.exact_m-x.exact_b).to_numpy();aa=int((dif==1).sum());bb=int((dif==-1).sum());da=(x.ARI_m-x.ARI_b).to_numpy();cols=x.collection_m.to_numpy();coll=np.unique(cols);n=np.array([(cols==c).sum() for c in coll]);de=np.array([dif[cols==c].sum() for c in coll]);dr=np.array([da[cols==c].sum() for c in coll]);sample=rng.integers(0,len(coll),(5000,len(coll)));den=n[sample].sum(1);ci=np.quantile(np.stack([de[sample].sum(1)/den,dr[sample].sum(1)/den],1),[.025,.975],axis=0);pv.append(dict(method=m,MCV_only=aa,other_only=bb,p_raw=binomtest(aa,aa+bb).pvalue if aa+bb else 1.,delta_exact=dif.mean(),delta_ARI=da.mean(),exact_low=ci[0,0],exact_high=ci[1,0],ARI_low=ci[0,1],ARI_high=ci[1,1]))
  pv=pd.DataFrame(pv);ix=pv.p_raw.sort_values().index;pv.loc[ix,'p_Holm']=np.minimum(1,np.maximum.accumulate(pv.loc[ix,'p_raw'].to_numpy()*np.arange(len(pv),0,-1)));pv.to_csv(root/'statistics.csv',index=False)
  old=[]
- for phase,fn in [('development','r5/development_candidates.csv'),('selection','r5/fresh_candidates.csv'),('external','r6/external_candidates.csv')]:
+ for phase,fn in [('development','selection/development_candidates.csv'),('selection','selection/fresh_candidates.csv'),('external','external/external_candidates.csv')]:
   f=src/fn
   if not f.exists():continue
   h=pd.read_csv(f);h['phase']=phase;h['candidate_id']=h.groupby(['dataset','seed']).cumcount();old.append(h)

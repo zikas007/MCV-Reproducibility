@@ -44,7 +44,7 @@ if __name__=='__main__':
  pv=pd.DataFrame(pv);ix=pv.p_raw.sort_values().index;pv.loc[ix,'p_Holm']=np.minimum(1,np.maximum.accumulate(pv.loc[ix,'p_raw'].to_numpy()*np.arange(len(pv),0,-1)));pv.to_csv(root/'statistics.csv',index=False)
  # Compare archived and replayed scores, by candidate ordinal within case.
  old=[]
- for phase,fn in [('development','r5/development_candidates.csv'),('selection','r5/fresh_candidates.csv'),('external','r6/external_candidates.csv')]:
+ for phase,fn in [('development','selection/development_candidates.csv'),('selection','selection/fresh_candidates.csv'),('external','external/external_candidates.csv')]:
   h=pd.read_csv(a.source/fn);h['phase']=phase;h['candidate_id']=h.groupby(['dataset','seed']).cumcount();old.append(h)
  old=pd.concat(old);merged=data.merge(old,on=['phase','dataset','seed','candidate_id'],suffixes=('_new','_old'));pd.DataFrame([dict(archived=len(old),replayed=len(data[data.phase!='real']),matched=len(merged),K_mismatch=int((merged.K_new!=merged.K_old).sum()),algorithm_mismatch=int((merged.algorithm_new!=merged.algorithm_old).sum()),max_MCV_delta=np.max(np.abs(merged.MCV-merged.MCV4)),max_ARI_delta=np.max(np.abs(merged.ARI_new-merged.ARI_old))) ]).to_csv(root/'archive_comparison.csv',index=False)
  # Minimum-size filtering on same candidate pool, no claim about min size 2.

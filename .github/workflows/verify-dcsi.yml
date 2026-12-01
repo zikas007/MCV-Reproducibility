@@ -1,0 +1,46 @@
+name: Official DCSI author-code comparison
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: 'release'
+      - name: Install dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          Rscript -e 'install.packages(c("dplyr","stringr","cccd","igraph","matrixcalc","pegas"), repos="https://cloud.r-project.org")'
+      - name: Fetch and check frozen benchmark coordinates
+        run: python code/fetch_inputs.py --phase external
+      - name: Fetch pinned author implementation
+        run: |
+          git clone https://github.com/JanaGauss/dcsi.git dcsi-author
+          git -C dcsi-author checkout 15ba6f7bd89151e64b009dc4329f678f416ddc6c
+      - name: Export archived candidates
+        run: python code/reference_checks/export_dcsi_inputs.py
+      - name: Run unmodified author functions
+        run: |
+          mkdir -p official_dcsi
+          Rscript -e 'sessionInfo()' > official_dcsi/R-session.txt
+          Rscript code/reference_checks/verify_dcsi.R dcsi-author/code/functions/separability_functions.R dcsi_input official_dcsi/author_scores.csv
+      - name: Compare score and selection results
+        run: python code/reference_checks/summarize_dcsi.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-dcsi-verification
+          path: official_dcsi/
+          if-no-files-found: warn

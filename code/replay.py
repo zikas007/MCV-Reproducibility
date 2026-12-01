@@ -1,4 +1,4 @@
-from run_round4 import *
+from candidate_models import *
 import argparse,json,hashlib,platform,importlib.metadata as md,resource
 from concurrent.futures import ProcessPoolExecutor
 try:
@@ -41,17 +41,17 @@ def candidate_stream(X,seed,kmax):
 
 def cases(src,phase):
  if phase=='external':
-  for p in sorted((src/'r6/input_cache').glob('*/*.data.gz')):
+  for p in sorted((src/'external/input_cache').glob('*/*.data.gz')):
    X=np.loadtxt(p);y=np.loadtxt(str(p).replace('.data.gz','.labels0.gz')).astype(int)
    if (y==0).any():continue
    yield phase,p.parent.name+'/'+p.name.split('.')[0],0,X,y
  elif phase=='development':
-  for p in sorted((src/'r4/generated').glob('*.npz')):
+  for p in sorted((src/'development/generated').glob('*.npz')):
    a=np.load(p);name,seed=p.stem.rsplit('_',1);yield phase,name,int(seed),a['X'],a['y']
-  for p in sorted((src/'r4/data').glob('*.txt')):
+  for p in sorted((src/'development/data').glob('*.txt')):
    a=np.loadtxt(p);yield phase,p.stem,0,a[:,:2],a[:,2].astype(int)
  elif phase=='selection':
-  for p in sorted((src/'r5/fresh_data').glob('*.npz')):
+  for p in sorted((src/'selection/fresh_data').glob('*.npz')):
    a=np.load(p);name,seed=p.stem.rsplit('_',1);yield phase,name,int(seed),a['X'],a['y']
  elif phase=='real':
   from sklearn.datasets import load_iris,load_wine,load_breast_cancer

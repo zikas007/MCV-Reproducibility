@@ -30,13 +30,13 @@ def main():
     a = p.parse_args(); r = pd.read_csv(a.registry)
     for row in r.itertuples():
         if row.phase == 'external' and a.phase in ['all','external']:
-            path = a.source/'r6/input_cache'/f'{row.dataset}.data.gz'
-            labels = a.source/'r6/input_cache'/f'{row.dataset}.labels0.gz'
+            path = a.source/'external/input_cache'/f'{row.dataset}.data.gz'
+            labels = a.source/'external/input_cache'/f'{row.dataset}.labels0.gz'
             fetch(GAG + row.dataset + '.data.gz', path)
             fetch(GAG + row.dataset + '.labels0.gz', labels)
             X = np.loadtxt(path); y = np.loadtxt(labels).astype(int)
         elif row.phase == 'development' and row.seed == 0 and a.phase in ['all','development']:
-            path = a.source/'r4/data'/f'{row.dataset}.txt'
+            path = a.source/'development/data'/f'{row.dataset}.txt'
             stem = 'spiral' if row.dataset == '3-spiral' else row.dataset
             fetch(SIPU + stem + '.txt', path)
             arr = np.loadtxt(path); X=arr[:,:2]; y=arr[:,2].astype(int)

@@ -1,5 +1,5 @@
 from mcv_pilot import *
-from run_mcv4 import graphs_for,score4
+from connectivity_core import graphs_for,score4
 from scipy.cluster.hierarchy import linkage,cut_tree
 from sklearn.cluster import DBSCAN,HDBSCAN
 from sklearn.neighbors import NearestNeighbors
