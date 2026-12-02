@@ -1,0 +1,3 @@
+dataset,n,dim,Ktrue,candidates,data_sha256,reference_sha256,source
+3MC,400,2,3,71,bfca3e791c35d535a989b7b8accd276efda5d231ea1ee6114ba00fbf603b7711,225801cee6fdec21966f087d7bcf7b3ac4a713d02807aa2322fdb0bb461a2ab0,https://raw.githubusercontent.com/JinzheLi/GPVI/e51e46ce8944fd7f9314a6380fd6186b853f1f1b/datasets/artificial/3MC.arff
+zelnik6,238,2,3,92,ba6c837ff11eae061dce0ea7b2c6242cb4e7db53b63b56a10c1a40107e70c553,a35f3709ae66e27dae27e7bef36d9e363ac140acb53e7d1fa426c331c585380f,https://raw.githubusercontent.com/JinzheLi/GPVI/e51e46ce8944fd7f9314a6380fd6186b853f1f1b/datasets/artificial/zelnik6.arff

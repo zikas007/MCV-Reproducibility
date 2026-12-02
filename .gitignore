@@ -5,3 +5,5 @@ inputs/development/data/
 inputs/external/input_cache/
 rerun/
 *.tmp
+
+inputs/additional_cache/

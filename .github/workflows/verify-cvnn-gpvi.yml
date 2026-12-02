@@ -1,0 +1,52 @@
+name: CVNN and GPVI reference-code checks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cvnn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: r-lib/actions/setup-r@v2
+      - run: python -m pip install -r requirements.txt
+      - run: python code/fetch_inputs.py --phase external
+      - run: |
+          git clone https://github.com/cran/fpc.git fpc-source
+          git -C fpc-source checkout 6079348570e793d7e437cb872e3dae6d9b000d43
+          python code/reference_checks/export_dcsi_inputs.py --out cvnn_input
+          mkdir -p official_cvnn
+          Rscript code/reference_checks/verify_cvnn_fpc.R fpc-source/R/clusterindexes.R cvnn_input official_cvnn/author_scores.csv
+          python code/reference_checks/summarize_cvnn.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-cvnn-verification
+          path: official_cvnn/
+  gpvi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt networkx==3.6.1
+      - run: python code/fetch_inputs.py --phase external
+      - run: |
+          git clone https://github.com/JinzheLi/GPVI.git gpvi-author
+          git -C gpvi-author checkout e51e46ce8944fd7f9314a6380fd6186b853f1f1b
+          python code/reference_checks/verify_gpvi_author.py --author gpvi-author --workers 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-gpvi-verification
+          path: official_gpvi/

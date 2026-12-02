@@ -1,0 +1,25 @@
+name: Additional external benchmark
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  extension:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt networkx==3.6.1 hdbscan==0.8.44
+      - run: python code/reference_checks/extend_benchmark.py --out additional_external
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: additional-external-results
+          path: additional_external/

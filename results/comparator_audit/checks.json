@@ -1,0 +1,8 @@
+{
+  "n": 1807,
+  "cvnn_comp_max_delta": 1.4210854715202004e-14,
+  "cvnn_sep_max_delta": 0.0,
+  "gpvi_paper_archive_max_delta": 1.1102230246251565e-16,
+  "gpvi_code_networkx_n": 26,
+  "gpvi_code_networkx_max_delta": 0.0
+}

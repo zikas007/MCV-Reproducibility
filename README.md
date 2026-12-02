@@ -13,10 +13,15 @@ The nominal MCV formulation and parameters are fixed. This research artifact inc
 - `results/plots/`: diagnostic panels for the 127 replay cases.
 - `results/audit/`: external-pool ablations, balanced selection, component perturbations, sensitivity, rank analysis, timings and statistical comparisons.
 - `results/stress/`: controlled bridge experiments, memory scaling, tie tests and two noisy CDC cases.
+- `results/official_dcsi/`: author-function comparisons, default eligibility and matched-pool results.
 - `results/official_dbcv/`: official HDBSCAN comparison outputs, numerical discrepancies and selection agreement.
 - `results/External_All_Indices_Curves.pdf` and `results/External_Selected_Partitions.pdf`: supplementary scientific figures for all 26 primary external cases.
 - `results/provisional_glass/`: archived, unverified data scores, not part of confirmed results.
 - `.github/workflows/verify-dbcv.yml` and `.github/workflows/verify-dcsi.yml`: manually triggered numerical checks.
+- `results/comparator_audit/`: expanded scores, selections, rankings and paired tests on the 1,807 external candidates.
+- `results/dcvi_source_port/`: separate end-to-end comparison on 20 two-dimensional datasets.
+- `results/additional_external/`: two completed external cases (3MC and Zelnik6), 163 candidates, and numeric source hashes.
+- `.github/workflows/verify-cvnn-gpvi.yml` and `.github/workflows/extend-external.yml`: pending direct reference execution and broader external evaluation.
 - `SHA256SUMS.txt`: integrity manifest for the distributed files.
 
 Historical numerical column names and function names are retained where necessary to reproduce the archived experiments; the proposed nominal method is called MCV.
@@ -55,7 +60,20 @@ python -m pip install hdbscan==0.8.44
 python code/verify_dbcv.py --source inputs --results results/replay --out official_dbcv
 ```
 
-The DCSI workflow uses the pinned author R repository and is available for manual execution in GitHub Actions. Its output must be inspected for finite-score coverage, errors, differences and selection agreement before making any validation claim. The DCSI workflow has not yet been executed or validated here. CVNN-L, GPVI-R and DCSI variants are independent research implementations, not certified reference implementations. The timed DBCV-R implementation is distinct from the official HDBSCAN implementation. DCVI has not been experimentally compared.
+The DCSI workflow uses the author R repository pinned at commit `15ba6f7bd89151e64b009dc4329f678f416ddc6c`. Both research configurations (all-point and adaptive-core pairwise aggregation) agree with the author functions on all 1,807 external candidates (maximum absolute score difference 6.67e-16; identical selected candidates on 26/26 datasets). These checks use wrappers implementing the stated research conventions, not the default author routine. The default real-world routine with minPts=5 and mean pairwise aggregation is evaluated on 1,560 candidates with minimum cluster size greater than ten; the 247 ineligible candidates are explicitly recorded. All eligible scores are finite. The matched-pool comparison is a post-hoc sensitivity analysis with unchanged MCV settings. Results and the R session are archived in `results/official_dcsi/`. Reproduce the matched-pool summary with `python code/reference_checks/compare_dcsi_eligible.py`. CVNN-L and GPVI-paper-R remain independent research implementations. CVNN-fpc-R and GPVI-code-R are source-informed translations checked by independent calculations, not direct executions of the original programs. The timed DBCV-R implementation is distinct from official HDBSCAN. DCVI proxies and the end-to-end MST-DCVI source translation are separately evaluated; MATLAB execution parity is not established.
+
+## Expanded comparator and external evaluation
+
+After retrieving the primary coordinates, run from the repository root:
+
+```bash
+python code/reference_checks/comparator_audit.py --workers 4
+python code/reference_checks/expanded_statistics.py
+python code/reference_checks/dcvi_source_port.py
+python code/reference_checks/extend_benchmark.py --datasets 3MC zelnik6
+```
+
+CVNN corrected routine: https://github.com/cran/fpc/blob/6079348570e793d7e437cb872e3dae6d9b000d43/R/clusterindexes.R. GPVI: https://github.com/JinzheLi/GPVI/tree/e51e46ce8944fd7f9314a6380fd6186b853f1f1b. DCVI: https://github.com/xjnine/DCVI/tree/9f530f877561a37717b1a60f35d5534c7a57b43d. The two completed additional cases are evaluated separately from the main 26. The external workflow specifies eight named datasets, including these two; six remain unexecuted. The CVNN/GPVI workflow is prepared but unexecuted; examine its coverage, errors and discrepancies before claiming direct parity. GPVI-code-R ties MCV at 16/26 exact counts and has lower relative RMSE, while MCV has higher mean ARI. The DCVI proxies are not the original DCVI and the end-to-end port is not a shared-pool comparator.
 
 ## Scope and limitations
 
