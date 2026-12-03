@@ -1,0 +1,3 @@
+dataset,local_candidates,remote_candidates,identical_canonical_vectors,reference_identical,coordinate_hash_match
+3MC,71,72,57,True,True
+zelnik6,92,92,92,True,True

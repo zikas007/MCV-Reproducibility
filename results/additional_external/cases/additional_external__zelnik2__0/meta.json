@@ -1,0 +1,18 @@
+{
+  "phase": "additional_external",
+  "dataset": "zelnik2",
+  "seed": 0,
+  "n": 303,
+  "dim": 2,
+  "data_sha256": "52b74ef5ab06347c31cc3c0830189d81729fc800a9015657c0ede0236570707e",
+  "reference_sha256": "99d22f483e8b8813685a3cd7d3e1d4ec5a48dc739411d8fcf764afc4788ce7a3",
+  "graph_seconds": 0.005232397000000333,
+  "total_seconds": 3.6246020109999932,
+  "peak_rss_kib": 427068,
+  "generated": 111,
+  "excluded": 11,
+  "duplicate": 10,
+  "unique": 90,
+  "failures": [],
+  "kmax": 10
+}

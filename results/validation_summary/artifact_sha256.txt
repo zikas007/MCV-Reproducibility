@@ -1,0 +1,4 @@
+b9c20f0b43bdedaee0f1cd47050b20737fc141a34df11dcb163ca8c256243e77  official-cvnn-verification.zip
+26b8fb7b680711d6a7a9e4e074696f537181f3776f3c40d5b312963c16916ce4  official-gpvi-verification.zip
+e10b0ea0857ee663eb5c96b39924a6c895ead44d59269487f297949e5031dc38  official-dbcv-verification (1).zip
+1cc8049b0bae540ef1d32e8019cca134475190119abff936f1d4ca01ae0aa60b  additional-external-results.zip

@@ -1,0 +1,12 @@
+{
+  "extension_datasets": 8,
+  "extension_candidates": 616,
+  "extension_observations": 5018,
+  "extension_reference_hashes_checked": 8,
+  "exact_coordinate_hash_matches_with_primary": 0,
+  "external_metrics_max_abs_delta": 3.219646771412954e-15,
+  "extension_selections_checked": 120,
+  "dbcv_repeat_max_abs_delta": 2.220446049250313e-16,
+  "coordinate_files_independently_rehashed": false,
+  "notes": "No exact coordinate hash duplicates with primary registry; this does not exclude reordered or transformed copies. Additional coordinates were not rehashed from the supplied outputs."
+}

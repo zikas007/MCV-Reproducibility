@@ -1,0 +1,11 @@
+{
+  "hdbscan": "0.8.44",
+  "candidates": 1807,
+  "finite": 1807,
+  "datasets_complete": 26,
+  "max_abs_delta": 0.0330625077150046,
+  "exact": 9,
+  "RMSE": 1.2900537269913732,
+  "ARI": 0.6651271418379489,
+  "same_selection": 26
+}

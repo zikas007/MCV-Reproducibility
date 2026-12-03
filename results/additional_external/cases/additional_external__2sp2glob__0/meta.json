@@ -1,0 +1,18 @@
+{
+  "phase": "additional_external",
+  "dataset": "2sp2glob",
+  "seed": 0,
+  "n": 2000,
+  "dim": 2,
+  "data_sha256": "06329153acf31f73e9e56606a2041d19484fbb4ae15cd552b9e80279060a1719",
+  "reference_sha256": "6ea1f1b87dde27352112732896974445b2e4376a7e280f42c3fb232dc5eab606",
+  "graph_seconds": 0.17599079799998663,
+  "total_seconds": 29.027395937999984,
+  "peak_rss_kib": 725956,
+  "generated": 111,
+  "excluded": 30,
+  "duplicate": 26,
+  "unique": 55,
+  "failures": [],
+  "kmax": 10
+}
